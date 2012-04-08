@@ -1,4 +1,4 @@
-[**HOME**](http://nodester.com) &nbsp;·&nbsp; [**CLI**](http://nodester.com/api)&nbsp;&nbsp;·&nbsp;&nbsp;[**REST**](http://nodester.com/api#rest)&nbsp;&nbsp;·&nbsp;&nbsp;[**INSTALL**](https://github.com/nodester/nodester/wiki/Install-nodester)&nbsp;·&nbsp; [**FAQ**](http://nodester.com/help#faq)&nbsp;&nbsp;·&nbsp;&nbsp;[**Common Problems**](https://github.com/nodester/nodester/wiki/Common-problems)
+[[**HOME**|Home]]&nbsp;·&nbsp; [[**CLI**|CLI]]&nbsp;&nbsp;·&nbsp;&nbsp;[[**REST**|REST]]&nbsp;&nbsp;·&nbsp;&nbsp;[[**INSTALL**|Install-nodester.md]]&nbsp;·&nbsp; [**FAQ**](http://nodester.com/help#faq)&nbsp;&nbsp;·&nbsp;&nbsp;[[**Common Problems**|Common-problems]]
 <hr>
 
 
