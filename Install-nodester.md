@@ -1,4 +1,4 @@
-[[**HOME**|Home]]&nbsp;·&nbsp; [[**CLI**|CLI]]&nbsp;&nbsp;·&nbsp;&nbsp;[[**REST**|REST]]&nbsp;&nbsp;·&nbsp;&nbsp;[[**INSTALL**|Install-nodester.md]]&nbsp;·&nbsp; [**FAQ**](http://nodester.com/help#faq)&nbsp;&nbsp;·&nbsp;&nbsp;[[**Common Problems**|Common-problems]]
+**[[HOME|Home]]**&nbsp;·&nbsp; **[[CLI|CLI]]**&nbsp;&nbsp;·&nbsp;&nbsp;**[[REST|REST]]**&nbsp;&nbsp;·&nbsp;&nbsp;**[[INSTALL|Install-nodester]]**&nbsp;·&nbsp; [**FAQ**](http://nodester.com/help#faq)&nbsp;&nbsp;·&nbsp;&nbsp;**[[Common Problems|Common-problems]]**
 <hr />
 # How to install nodester in you personal cloud.
 
