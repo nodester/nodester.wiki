@@ -1,7 +1,4 @@
 **[[HOME|Home]]**&nbsp;·&nbsp; **[[CLI|CLI]]**&nbsp;&nbsp;·&nbsp;&nbsp;**[[REST|REST]]**&nbsp;&nbsp;·&nbsp;&nbsp;**[[INSTALL|Install-nodester]]**&nbsp;·&nbsp; [**FAQ**](http://nodester.com/help#faq)&nbsp;&nbsp;·&nbsp;&nbsp;**[[Common Problems|Common-problems]]**
-<hr>
-
-
 <hr />
 
    Our command line interface allows you to manage your user account and applications with simple commands. Before you can begin using
