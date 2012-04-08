@@ -1,3 +1,5 @@
+[**HOME**](http://nodester.com) &nbsp;·&nbsp; [**CLI**](http://nodester.com/api)&nbsp;&nbsp;·&nbsp;&nbsp;[**REST**](http://nodester.com/api#rest)&nbsp;&nbsp;·&nbsp;&nbsp;[**INSTALL**](https://github.com/nodester/nodester/wiki/Install-nodester)&nbsp;·&nbsp; [**FAQ**](http://nodester.com/help#faq)&nbsp;&nbsp;·&nbsp;&nbsp;[**Common Problems**](https://github.com/nodester/nodester/wiki/Common-problems)
+<hr />
 # How to install nodester in you personal cloud.
 
 _Nodester - A node.js hosting platform_

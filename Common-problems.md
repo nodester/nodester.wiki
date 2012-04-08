@@ -1,3 +1,6 @@
+[**HOME**](http://nodester.com) &nbsp;·&nbsp; [**CLI**](http://nodester.com/api)&nbsp;&nbsp;·&nbsp;&nbsp;[**REST**](http://nodester.com/api#rest)&nbsp;&nbsp;·&nbsp;&nbsp;[**INSTALL**](https://github.com/nodester/nodester/wiki/Install-nodester)&nbsp;·&nbsp; [**FAQ**](http://nodester.com/help#faq)&nbsp;&nbsp;·&nbsp;&nbsp;[**Common Problems**](https://github.com/nodester/nodester/wiki/Common-problems)
+<hr />
+
 ### ... and questions that you can find deploying to nodester
 I heard that you have a problem, let me say this clear, when you create an app in our platform, you can run into a pile of problems, mostly because bad configuration of your environment, or our cli tool doesn't read them correctly. But most of them are not related to our platform. 
 
