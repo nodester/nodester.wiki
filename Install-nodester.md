@@ -254,10 +254,14 @@ Also you might want to chown the proxy_table to nodester:
 
 ## Ready, set, GO!
 
-Start up the proxy and main/api app (do this as nodester):
+Copy the two files inside upstart dir to `/etc/init/` or wherever you have the upstart path:
 
     > cd nodester
-    > ./bin/app_start.sh && sudo ./bin/proxy_start.sh
+    > sudo cp upstart/* /etc/init/
+
+Then you can run the app with:
+
+    > sudo start proxy &&  start app
   
 Test the web frontend at 127.0.0.1:80 or example.co, and the api too api.example.co
 
