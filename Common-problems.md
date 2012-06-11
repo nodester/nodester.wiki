@@ -193,6 +193,8 @@ Since this is a free service, we need to keep the quality of it. The standard fo
 ### Buggy nodester is buggy
 Do you think that maybe the problem is a bug or a major problem with the nodester core? [Fill a issue](https://github.com/nodester/nodester/issues).
 
+## No access to console interface
+Sometimes working from a web-only-locked public terminal like in schools/libraries/airports/windows means no access to cli. In such cases you can use an online IDE with build-in command line tools, for example [Cloud9 IDE](http://c9.io) – see [[this tutorial|How-to-deploy-to-Nodester-from-Cloud9-IDE]] for setup instructions.
 
 ## Personal support
 None of this is your problem? Contact us at:

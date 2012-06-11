@@ -1,3 +1,2 @@
-
 <img src="https://a248.e.akamai.net/assets.github.com/img/507bb9f566c0e132e9e212146dc3bdb0cc3948ea/687474703a2f2f6769746875622e736f636b65746275672e636f6d2f747769747465722e706e67" />&nbsp;&nbsp;[Twitter](http://twitter.com/nodester)&nbsp;·&nbsp; <img src="https://a248.e.akamai.net/assets.github.com/img/a9e56b05faccc5558c4a176d5f7fd7e017d832c9/687474703a2f2f6769746875622e736f636b65746275672e636f6d2f6275672e706e67">&nbsp;&nbsp;[Issues](http://github.com/nodester/nodester/issues)&nbsp;·&nbsp; <img src="http://nodester.com/images/rocket-md-right.png" width=15 / >&nbsp;&nbsp;[IRC](http://irc.nodester.com)
 <img src="http://nodester.com/images/top.png" width="100%" height=3/>
