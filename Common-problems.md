@@ -206,7 +206,7 @@ None of this is your problem? Contact us at:
 
 We are glad to help you out.
 
-### Known problems
+# Known problems
 - Until today, we are tracking some `EACCESS` errors, for those trying to write files to the server you better wait for it.
 
 - node-v0.7.x shows `path.existsSync is deprecated. It is now called fs.existsSync`, we are going to fix this until a stable 0.7.x version. Because it's just a warning. Everything else works fine.
