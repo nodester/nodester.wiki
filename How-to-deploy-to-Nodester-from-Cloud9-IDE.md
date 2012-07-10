@@ -42,13 +42,15 @@
 12. Click “OK” to save the options and dismiss the dialogue
 13. Click the “POST” button to submit your API call. Your Response should look something like:
 
-        HTTP/1.1 200 OK
-        Content-Length: 20
-        Content-Type: application/json; charset=utf-8
-        Connection: close
-        X-Powered-By: Express {
-          "status": "success"
-        }
+    ```http
+    HTTP/1.1 200 OK
+    Content-Length: 20
+    Content-Type: application/json; charset=utf-8
+    Connection: close
+    X-Powered-By: Express {
+      "status": "success"
+    }
+    ```
 
     If your response does not have the “status” of “success”, you have to repeat the above steps again (most likely because something was mistyped, that username is taken, or something else funky happened).
 14. Now that you have a Nodester account, it’s time to create your first Nodester app!
@@ -89,18 +91,20 @@ There are 2 options for creating a Nodester app with the API, I will walk you th
 9.  Click “POST”
 10. The response you should get looks like:
 
-        HTTP/1.1 200 OK
-        Content-Length: 182
-        Content-Type: application/json
-        Connection: close
-        X-Powered-By: Express {
-          "status": "success",
-          "port": 13092,
-          "gitrepo": "git@nodester.com:/node/git/nodester-deploy/4939-840ce8a201f03c7d27852a5bde15b55e.git",
-          "start": "server.js",
-          "running": false,
-          "pid": "unknown"
-        }
+    ```http
+    HTTP/1.1 200 OK
+    Content-Length: 182
+    Content-Type: application/json
+    Connection: close
+    X-Powered-By: Express {
+      "status": "success",
+      "port": 13092,
+      "gitrepo": "git@nodester.com:/node/git/nodester-deploy/4939-840ce8a201f03c7d27852a5bde15b55e.git",
+      "start": "server.js",
+      "running": false,
+      "pid": "unknown"
+    }
+    ```
 
 11. Let’s get this app into Cloud9, so we can add some code and get it running!
 
@@ -121,14 +125,16 @@ There are 2 options for creating a Nodester app with the API, I will walk you th
 2.  For this tutorial, we will just get this app running the Nodejs.org “Hello World” code with some small tweaks to get it to run on Nodester and still debug on Cloud9
     Cloud9 requires you to use `process.env.C9_PORT`as your port for Node’s `.listen()`method and Nodester requires you to use a port specified to your app (They will have this environmental variable working soon), so I use this modified code for my “Hello World” app:
 
-        var port = process.env.C9_PORT || 13087;
-        // Change 13087 to the port specified for your app
-        // 
-        var http = require('http');
-        http.createServer(function (req, res) {
-          res.writeHead(200, {'Content-Type': 'text/plain'});
-          res.end('Hello World\n');
-        }).listen(port);
+    ```js
+    var port = process.env.C9_PORT || 13087;
+    // Change 13087 to the port specified for your app
+    // 
+    var http = require('http');
+    http.createServer(function (req, res) {
+      res.writeHead(200, {'Content-Type': 'text/plain'});
+      res.end('Hello World\n');
+    }).listen(port);
+    ```
 
 3.  Now, you want to save the code in the untitled document as the filename you specified as your start file when creating your Nodester app.
 4.  Once saved, clicking the “Run” button will bring up a dialogue box for a run configuration, where you can name your configuration and specify which file it is to run as the start file (server.js for me). You can then click “Run” on that dialogue box.
@@ -142,19 +148,25 @@ There are 2 options for creating a Nodester app with the API, I will walk you th
 1.  Pushing your app to Nodester requires a little knowledge of Git (even though you don’t install it on your local machine, Cloud9 is still using it behind the scenes).
 2.  In the Cloud9 Command Line (at the bottom of the screen), we around going to want to issue the command (either type or copy-paste):
 
-        git add .
+    ```sh
+    git add .
+    ```
 
     to add all files to the Git repo.
 
 3.  Next, we want to issue the command:
 
-        git commit -m 'initial commit'
+    ```sh
+    git commit -m 'initial commit'
+    ```
 
     to make our initial commit to the Git repo.
 
 4.  The last command we need to issue is
 
-        git push origin master
+    ```sh
+    git push origin master
+    ```
 
     to push our changes to the Nodester Git repo.
 
