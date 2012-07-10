@@ -6,6 +6,7 @@ I heard that you have a problem, let me say this clear, when you create an app i
 
 ### Summary
 
+- [[Deploying from Cloud9|How-to-deploy-to-Nodester-from-Cloud9-IDE]]
 - [Git issues](#n1)
 - [Ports](#n2)
 - [RSA Problems](#n3)
@@ -148,7 +149,7 @@ If you want to stay updated about which versions we are running:
 
 It'll print the correct versions values.
 
-<a name="n6-1" />
+<a name="n6-1" />   
 #### Runtime flags
 
 Nodester has built-in support for runtime flags (`--v8-options`, `--harmony`, etc.)
