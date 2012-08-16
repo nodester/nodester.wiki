@@ -102,7 +102,7 @@ and more...
 **Correct**:
 
 ```js
-    fs.readFileSync(__dirname+'/file')
+    fs.readFileSync(__dirname + '/file')
     fs.readFileSync(__dirname + '/../file')
     fs.readFileSync(__dirname + '/../')
 ```
