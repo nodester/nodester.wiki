@@ -30,6 +30,7 @@ I heard that you have a problem, let me say this clear, when you create an app i
 ### Git issues
 Nodester runs a `git` server, so by default you need to have installed git locally. To add the remote repo you need to do this:
 
+    ```sh
     > nodester app create APPNAME index.js
     ... logs
     # for a clean installation
@@ -39,16 +40,21 @@ Nodester runs a `git` server, so by default you need to have installed git local
     .... logs
      git-repo url: git@nodester.com:/node/git/alejandromg/APP_ID.git
     > git remote add nodester git@nodester.com:/node/git/alejandromg/APP_ID.git
+    ```
 
 Then you need to commit your changes and finally:
 
+    ```sh
     > git push nodester master
+    ```
 
 This command is going to push your changes and to restart the app. If you have dependencies run `nodester npm install APPNAME`. And that's all.
 
 Wait but what about:
 
+    ```sh
     fatal: The remote end hung up unexpectedly
+    ```
 
 Many things can be causing this error, but it's more often because your [RSA keys](#a)
 
@@ -56,9 +62,11 @@ Many things can be causing this error, but it's more often because your [RSA key
 ### The port is already in use
 Well this is a easy one, just add the next param to your listen method in your server. Nodester creates a global variable for each app, where resides the port that we assign to your app. This key-value is `process.env['app_port']`. You can fix it doing this:
 
+    ```js
     http.createServer(function(req,res){
     ...
     }).listen(process.env['app_port'] || 3000);
+    ```
 
 In this case, you don't need to be worried about running locally or in nodester. It'll just work.
 
@@ -84,27 +92,35 @@ Usually when you are reading a file you need to use absolute paths.
 
 **Incorrect:**
 
+    ```js
     fs.readFileSync('./file')
     fs.readFileSync('../file')
     fs.readFileSync('../')
+    ```
 and more...
 
 **Correct**:
 
+    ```js
     fs.readFileSync(__dirname+'/file')
     fs.readFileSync(__dirname + '/../file')
     fs.readFileSync(__dirname + '/../')
+    ```
 
 e.g: Assumming that you have a code like this:
 
+    ```js
     var file = path.normalize('./db/test.json');
     fs.readFile(file, toWrite,'utf8', function (err) {
       ....
     });
+    ```
 
 You need to change it the first line by:
 
+    ```js
     var file = path.normalize(__dirname, '/db/test.json');
+    ```
 
 nodester needs absolute paths to work correctly.
 
@@ -131,6 +147,7 @@ If you are using [nowjs](http://nowjs.org)  read please about ["Variable Sync"](
 
 If you didn't know we are running 0.4.9, 0.4.12 and 0.6.12. But by default all the apps are going to run under 0.4.9 at least that you especified the version:
 
+    ```json
     {
       "name": "myAwesomeAPPName",
       "description": "Description about it",
@@ -141,6 +158,7 @@ If you didn't know we are running 0.4.9, 0.4.12 and 0.6.12. But by default all t
       },
       "node":"0.6.12"
     }
+    ```
 
 The key is `node` and the posible values are: '0.4.9','0.4.12','0.6.12','0.6.17','0.8.1'
 If you want to stay updated about which versions we are running:
@@ -160,6 +178,7 @@ the runtime flags that you want.
 
 e.g. Having the same package.json of the previous example:
 
+    ```json
     {
         ...
         "node":"0.6.12",
@@ -169,6 +188,7 @@ e.g. Having the same package.json of the previous example:
         ]
         ...
     }
+    ```
 
 
 <a name="n7" />
@@ -189,6 +209,7 @@ Then [@gotik](http://github.com/gotik) [commented](https://github.com/nodester/n
 
 >Here is a piece of code I use for compile stylus, and works perfect in nodester:
 
+    ```js
     var stylus = require('stylus');
 
     .....
@@ -213,6 +234,7 @@ Then [@gotik](http://github.com/gotik) [commented](https://github.com/nodester/n
         app.use(app.router);
 
     ....
+    ```
 
 <a name="n9" />
 ### Native modules
@@ -226,15 +248,21 @@ Our cli utility is way to useful and let you go more quickly in the deployment f
 
 Basic commands are:
 
+    ```sh
     nodester app create APPNAME <init_file.js>
+    ```
 
 Most people don't pass the `<init_file.js>` param, so after when you try to deploy you'll get a error saying that there is no a init_file, by default nodester set it up to `server.js` in which is your server code.
 
+    ```sh
     nodester app logs APPNAME
+    ```
 
 Show the logs or every `console.log` that you put in your code, jf no APPNAME is passed a verbose error, will be show it up.
 
+    ```sh
     nodester app create|restart|delete|info|stop|start|clone <params>
+    ```
 
 Basically this is the most important command in the tool. This is where you lunch, delete, restart, create apps. Enough said.
 
@@ -242,7 +270,9 @@ If you want more info about nodester-cli just put:`nodester` in your CLI and all
 
 **Protip:** If you didn't init your app ( via `nodester app init APPNAME`), because you had it already. You can avoid all the APPNAME params echoing this in your app root dir
 
+    ```sh
     > echo "appname=APPNAME" > .nodester.appconfig
+    ```
 
 In this case you don't need anymore to be specifing  your appname in every nodester-cli call.
 
