@@ -189,4 +189,4 @@ I hope this post helps some people (especially ones developing on Windows or Chr
 
 
 ----
-Original article: http://iceddev.tumblr.com/post/18285346447/create-and-deploy-a-nodester-app-without-installing-git
+Original article: http://blog.iceddev.com/2012/02/25/create-and-deploy-a-nodester-app-without-installing-git-using-cloud9-ide/
