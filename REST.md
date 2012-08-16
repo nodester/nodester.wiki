@@ -6,7 +6,7 @@
    The force is strong with our REST API.
 
 ## Base URL:
-    http://api.nodester.com</b>
+    http://api.nodester.com
 
 <hr />
 <table class="bordered-table zebra-striped">
