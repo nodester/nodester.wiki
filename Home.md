@@ -5,7 +5,7 @@
 [[http://nodester.com/images/rocket-md-right.png|align=left|float|width=150px]] 
 ### Open Source Node.JS Hosting PaaS, CLI and RESTful API</span>
 
-Nodester is a free and open source Node.JS hosting platform and service for managing multi-tenant hosted NodeJS apps.  It consists of an RESTful API that allows developers to create and manage Node.JS apps online as well as a command line interface to simply steps instead of using cURL.  NodeJS apps names are assigned as subdomains that proxy to ports with an assigned addresses.  Git is used to push updates to Nodester and instances (dynos) are launched using post-receive hooks so that they run until you stop them.
+Nodester is a free and open source Node.JS hosting platform and service for managing multi-tenant hosted NodeJS apps.  It consists of an RESTful API that allows developers to create and manage NodeJS apps online as well as a command line interface to simply steps instead of using cURL.  NodeJS apps names are assigned as subdomains that proxy to ports with an assigned addresses.  Git is used to push updates to Nodester and instances (dynos) are launched using post-receive hooks so that they run until you stop them.
 
 ## Demo
 
@@ -55,8 +55,3 @@ http://github.com/nodester
 * Hit us up in IRC at freenode#nodester or [webIRC App](http://irc.nodester.com)
 * You can also ask questions and provide feedback in our google group at http://groups.google.com/group/nodester
 * Or our [Issues Board](http://github.com/nodester/nodester/issues)
-
-## Node.js Course
-To learn Node.js in-depth 
-
-<a href="http://javascripttrainingcourses.com/JS/Node-JS-Training" title="Node.js Training">Node.js Training</a>
